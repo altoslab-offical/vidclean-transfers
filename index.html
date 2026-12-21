@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>VidClean v3.5 — 真人 10767 手機驗收</title>
+  <title>VidClean v3.6 — 真人 10767 手機驗收（對標 Video 12）</title>
   <style>
     :root { --bg:#0d1117; --card:#161b22; --line:#30363d; --fg:#f0f6fc; --mut:#8b949e; --acc:#2f81f7; --ok:#3fb950; --warn:#d29922; }
     * { box-sizing: border-box; }
@@ -12,7 +12,7 @@
     h1 { font-size: 20px; margin: 4px 0 6px; letter-spacing: -0.01em; }
     .sub { color: var(--mut); font-size: 13px; margin: 0 0 14px; }
     .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; margin-bottom: 14px; }
-    .badge { display: inline-block; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: rgba(63,185,80,.15); color: var(--ok); border: 1px solid rgba(63,185,80,.35); margin-right: 6px; }
+    .badge { display: inline-block; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: rgba(63,185,80,.15); color: var(--ok); border: 1px solid rgba(63,185,80,.35); margin-right: 6px; margin-bottom: 4px; }
     .badge.warn { background: rgba(210,153,34,.14); color: var(--warn); border-color: rgba(210,153,34,.35); }
     video { width: 100%; border-radius: 10px; background: #000; display: block; margin-top: 8px; }
     .jumps { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
@@ -24,60 +24,59 @@
     .stat span { color: var(--mut); font-size: 11px; }
     .note { font-size: 13px; color: #c9d1d9; margin: 8px 0 0; padding-left: 16px; }
     .note li { margin: 4px 0; }
-    a.btn { display: inline-block; margin-top: 10px; background: var(--acc); color: #fff; text-decoration: none; padding: 9px 14px; border-radius: 9px; font-size: 13px; font-weight: 600; }
+    a.btn { display: inline-block; margin-top: 10px; background: var(--acc); color: #fff; text-decoration: none; padding: 9px 14px; border-radius: 9px; font-size: 13px; font-weight: 600; margin-right: 8px; }
+    a.btn.sec { background: #21262d; border: 1px solid var(--line); color: var(--fg); }
     .links { font-size: 12px; color: var(--mut); margin-top: 18px; display: flex; gap: 12px; flex-wrap: wrap; }
     .links a { color: var(--mut); }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <h1>真人 10767 — 沉默的羔羊 EP1</h1>
+    <h1>真人 10767 — 沉默的羔羊 EP1（v3.6）</h1>
     <p class="sub">
-      <span class="badge">v3.5 物理反混色</span>
-      <span class="badge">黃果 OCR 0/273</span>
+      <span class="badge">v3.6 對標 Video 12 時序 ProPainter</span>
+      <span class="badge">細筆畫遮罩（保留真實眼神/嘴型）</span>
+      <span class="badge">黃果 OCR 0 / 273</span>
       <span class="badge warn">動漫 18149 待確認後再跑</span>
     </p>
 
     <div class="card">
-      <div style="font-weight:600;font-size:15px;">1. 手機全片預覽（1280×720 / 30fps / 2m16s / 15 MB）</div>
-      <video id="mainVid" controls playsinline preload="metadata" src="10767_mobile_720p.mp4"></video>
+      <div style="font-weight:600;font-size:15px;">1. 手機全片預覽（1280×720 / 30fps / 2m16s / 24 MB）</div>
+      <video id="mainVid" controls playsinline preload="metadata" src="10767_mobile_720p_v36.mp4"></video>
       <div class="jumps">
-        <button onclick="seek(3.0)">00:03 開場彈窗＋人臉</button>
-        <button onclick="seek(5.5)">00:05 臉頰特寫</button>
-        <button onclick="seek(28.0)">00:28 眼睛特寫</button>
-        <button onclick="seek(41.0)">00:41 鏡像浮水印</button>
-        <button onclick="seek(68.0)">01:08 通話特寫</button>
-        <button onclick="seek(130.0)">02:10 白底手機</button>
+        <button onclick="seek(2.0)">0:02 bumper</button>
+        <button onclick="seek(5.0)">0:05 臉頰</button>
+        <button onclick="seek(40.0)">0:40 轉場</button>
+        <button onclick="seek(68.0)">1:08 說話特寫</button>
+        <button onclick="seek(88.0)">1:28 說話特寫</button>
+        <button onclick="seek(133.0)">2:13 結尾</button>
       </div>
-      <a class="btn" href="https://github.com/altoslab-offical/vidclean-transfers/releases/download/v20261221-dual-v35/10767_chenmo_de_gaoyang_ep1_clean_v35.mp4">下載原畫質完整檔（32 MB）</a>
+      <a class="btn" href="https://github.com/altoslab-offical/vidclean-transfers/releases/download/v20261221-dual-v35/10767_._EP1_clean.mp4">下載高畫質主檔（44 MB）</a>
+      <a class="btn sec" href="https://github.com/altoslab-offical/vidclean-transfers/releases/download/v20261221-dual-v35/10767_mobile_720p_v36.mp4">下載手機版 MP4（24 MB）</a>
     </div>
 
     <div class="card">
-      <div style="font-weight:600;font-size:15px;">2. 1:1 原解析度對比短片（左 RAW｜右 CLEAN，10 秒）</div>
-      <p class="sub" style="margin:2px 0 0;">自動截取高風險段落：00:04.8 臉頰、00:27.5 眼睛、00:40.8 鏡像門、01:01.5 彈窗、02:09.5 白底手機。</p>
-      <video controls playsinline loop muted preload="metadata" src="10767_roi_qa_v35.mp4"></video>
-    </div>
-
-    <div class="card">
-      <div style="font-weight:600;font-size:15px;">3. 實測 QA 數據（Layer-1 零 Token 硬門檻）</div>
+      <div style="font-weight:600;font-size:15px;">2. v3.6 修復重點與實測指標</div>
       <div class="grid">
-        <div class="stat"><span>Huangguo OCR 殘留</span><b>0 / 273</b></div>
+        <div class="stat"><span>Huangguo OCR 殘留</span><b>0 / 273（icon: 0）</b></div>
         <div class="stat"><span>浮動標追蹤鎖定率</span><b>99.9%（4,077/4,082）</b></div>
-        <div class="stat"><span>頂部黃果角標閃動比</span><b>0.666（0 殘留）</b></div>
-        <div class="stat"><span>灰塊 / 糊雲檢測</span><b>PASS（flat=0.0）</b></div>
-        <div class="stat"><span>Residual p95 / max</span><b>0.100 / 0.207（PASS）</b></div>
-        <div class="stat"><span>主清洗 / 浮動反混色</span><b>289s / 38.3s</b></div>
+        <div class="stat"><span>頂部黃果角標閃動比</span><b>0.679（極平滑）</b></div>
+        <div class="stat"><span>Logo 最大跳動比</span><b>1.937（&lt; 2.2，0 漏幀）</b></div>
+        <div class="stat"><span>f=1200..1224 轉場補丁</span><b>grad corr 0.954 → 0.040</b></div>
+        <div class="stat"><span>7 處人臉/細節重修</span><b>405 幀（細筆畫遮罩）</b></div>
       </div>
       <ul class="note">
-        <li>已修正 00:03（f=48–122）人臉誤傷，女主臉部 100% 為原片銳利像素。</li>
-        <li><strong>已知細節（誠實列出）</strong>：00:41（鏡像門）仍有極淡的「短剧」殘影；01:42（f=3060）唯一 OCR 命中是黃果搬運前就燒死在原片的舊浮水印「荔枝短剧 lizdj001.com」。</li>
-        <li>片長裁至 2m16s（避開尾段手機不合規畫面）；若檢查覺得某處要加強直接跟我說，沒問題我再繼續修動漫 18149。</li>
+        <li><strong>已修 0:02 果凍晃動</strong>：恢復 Video 12 同款時序 ProPainter bumper（<code>pad_pre=12, pad_post=12</code>）並保留人臉 y-band 保護。</li>
+        <li><strong>已修 0:05 臉頰透明殘影</strong>：移除壓縮影片上必閃的物理反解（<code>inpaint</code>），鎖定 <code>invisible → propainter</code>。</li>
+        <li><strong>已修 0:40 鏡像漏清</strong>：<code>_compute_present_mask</code> 補上 <code>±30f</code> lead-in 擴張，並重修 <code>f=1200..1224</code>。</li>
+        <li><strong>已修 1:08 嘴巴/眼睛抹糊</strong>：<code>sprite_pp_masks</code> 改用細筆畫原生遮罩（無 <code>FILLED</code>/<code>convexHull</code> 磚塊），完整保留真實張眼、睫毛與說話嘴型。</li>
+        <li><strong>誠實說明（非黃果）</strong>：<code>f=2970</code>、<code>f=3255</code> 兩筆 OCR 命中皆為原片燒死的舊浮水印「荔枝短剧 lizdj001.com」；<code>f=3960</code> 手機聊天模糊為原片自帶效果。</li>
       </ul>
     </div>
 
     <div class="links">
       <a href="10586.html">歷史：10586 任意門</a>
-      <a href="18149.html">待重修：18149 女友的朋友（舊版）</a>
+      <a href="18149.html">待確認後重修：18149 女友的朋友</a>
     </div>
   </div>
   <script>
