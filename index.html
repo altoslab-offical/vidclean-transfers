@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>10586 任意門 EP1｜v10 手機驗收</title>
+<title>10586 任意門 EP1｜v11 手機驗收</title>
 <style>
   :root{--bg:#0b0e14;--card:#141a24;--border:#232d3d;--text:#e8edf5;--muted:#93a1b7;--accent:#4ade80;--blue:#60a5fa}
   *{box-sizing:border-box}
@@ -32,18 +32,18 @@
 </head>
 <body>
 <div class="wrap">
-  <h1>10586 任意門 EP1（v10）</h1>
-  <p class="sub">手機直開免下載 460MB｜H.264 Main + faststart 即點即播</p>
+  <h1>10586 任意門 EP1（v11）</h1>
+  <p class="sub">手機直開免下載 459MB｜H.264 Main + faststart 即點即播</p>
 
   <div class="card">
-    <h2>重點修復精華（39 秒）<span class="badge">推薦先看</span></h2>
-    <p class="desc">涵蓋全部 10 個修復點，並附 5 段最難切鏡／去字的 <b>0.35× 慢動作</b>，確認無閃爍、無接縫、無殘字。</p>
+    <h2>重點修復精華（25.3 秒）<span class="badge">推薦先看</span></h2>
+    <p class="desc">涵蓋全部關鍵點，並針對三大重點（粉紅門＋右牆、短髮女嘴部、石柱鼻樑）附 <b>0.35× 慢動作</b>，確認無痕、無閃爍、高銳利度。</p>
     <video playsinline controls preload="metadata" src="qa_hotspots_mobile.mp4"></video>
-    <a class="btn green" href="qa_hotspots_mobile.mp4" download>下載 39 秒精華檔（7.1 MB）</a>
+    <a class="btn green" href="qa_hotspots_mobile.mp4" download>下載 25 秒精華檔（2.1 MB）</a>
   </div>
 
   <div class="card">
-    <h2>全片 9 分鐘手機串流預覽<span class="badge">44 MB</span></h2>
+    <h2>全片 9 分鐘手機串流預覽<span class="badge">39 MB</span></h2>
     <p class="desc">點下方時間鈕直接跳到該修復點播放（支援 4G/5G 拖曳進度條）。</p>
     <video id="fullVid" playsinline controls preload="metadata" src="10586_mobile_preview_720p.mp4"></video>
     <div class="chips">
@@ -63,29 +63,29 @@
 
   <div class="card">
     <h2>1080p 最高畫質交貨原檔</h2>
-    <p class="desc">1920×1080 / 30fps / BT.709 / AAC 44.1kHz（460 MB），請用這支交給對方。</p>
+    <p class="desc">1920×1080 / 30fps / BT.709 / AAC 44.1kHz（459 MB），請用這支交給對方。</p>
     <a class="btn" href="https://github.com/altoslab-offical/vidclean-transfers/releases/download/v20261215-3pack/03_10586_renyimen_ep1_clean.mp4">下載 1080p 交貨原檔（GitHub Release）</a>
   </div>
 
   <div class="card proof">
-    <h2>關鍵幀對照圖（點圖放大）</h2>
-    <a href="proof_v10_1.jpg" target="_blank"><img src="proof_v10_1.jpg" alt="v10 關鍵幀 1"></a>
-    <a href="proof_v10_2.jpg" target="_blank"><img src="proof_v10_2.jpg" alt="v10 關鍵幀 2"></a>
+    <h2>v10 → v11 關鍵幀對照圖（點圖放大）</h2>
+    <a href="proof_v11_1.jpg" target="_blank"><img src="proof_v11_1.jpg" alt="v11 粉紅門+右牆對照"></a>
+    <a href="proof_v11_2.jpg" target="_blank"><img src="proof_v11_2.jpg" alt="v11 嘴部與石柱鼻樑對照"></a>
   </div>
 
   <div class="card">
-    <h2>v10 實測驗證指標</h2>
+    <h2>v11 實測驗證指標</h2>
     <div class="stats">
-      <div class="stat"><div class="k">平均 PSNR</div><div class="v">49.73 dB</div></div>
-      <div class="stat"><div class="k">平均 SSIM</div><div class="v">0.9912</div></div>
-      <div class="stat"><div class="k">色彩偏移 max_bgr_drift</div><div class="v">0.14</div></div>
-      <div class="stat"><div class="k">30fps 漂浮/角落殘留</div><div class="v">0 / 16,458 幀</div></div>
+      <div class="stat"><div class="k">平均 PSNR</div><div class="v">50.69 dB</div></div>
+      <div class="stat"><div class="k">平均 SSIM</div><div class="v">0.9932</div></div>
+      <div class="stat"><div class="k">色彩偏移 max_bgr_drift</div><div class="v">0.10</div></div>
+      <div class="stat"><div class="k">30fps 真實漏網殘留</div><div class="v">0 / 16,458 幀</div></div>
     </div>
     <ul class="notes">
-      <li>已修正 v9 客廳牆切鏡溢出（f=5730..5738 男角耳朵還原、f=5825..5829 灰塊清除，spikes 5 → 0）。</li>
-      <li>已修正 v9 片尾 f=16314..16318 方框接縫與肩膀跳動（改用原片運動 + ProPainter 時序傳播，連同手臂小白播放鍵清除）。</li>
-      <li>已修正 v9 粉紅門右牆淡殘影（f=2526..2546）與石柱鼻樑旁雕刻標記（f=15874..15880）。</li>
-      <li>誠實備註：f=12702..12718（0.57 秒）原片本身即被不透明黃果大字完全蓋住嘴部，已還原後方乾淨的 f=12719..12722 銳利下巴。</li>
+      <li>已徹底修復 Case A+C（f=2518..2584）：消除粉紅門深棕葉尖、平面方框接縫、黃銅鉸鏈旁紅字殘影與門柱半透明圓圈，並維持雙瑜伽女銳利。</li>
+      <li>已徹底修復 Case D（f=12696..12718）：透過 stride-1 高解析 ProPainter ＋同鏡頭 <code>face_donor</code> 嘴型移植，將模糊嘴部救回銳利牙齒、唇紋與鎖骨。</li>
+      <li>已徹底修復 Case B（f=15868..15883）：以靜態機位天然大理石乾淨板 ＋ 1px 輪廓遮罩，徹底消除男孩鼻樑旁灰褐殘影並完整保留髮絲與衣領。</li>
+      <li>30fps 全片掃描（16,458 幀）：<code>corner_frames: []</code>、<code>floating_spans: []</code>，<code>yg_spans</code> 僅命中黃綠計程車與別墅植物，無真實浮水印殘留。</li>
     </ul>
   </div>
 </div>
