@@ -3,85 +3,127 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>VidClean v3.6 — 真人 10767 手機驗收（對標 Video 12）</title>
+  <title>VidClean v4.0 — 雙片全清手機驗收（10767 + 18149）</title>
   <style>
     :root { --bg:#0d1117; --card:#161b22; --line:#30363d; --fg:#f0f6fc; --mut:#8b949e; --acc:#2f81f7; --ok:#3fb950; --warn:#d29922; }
     * { box-sizing: border-box; }
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", sans-serif; background: var(--bg); color: var(--fg); line-height: 1.5; }
-    .wrap { max-width: 780px; margin: 0 auto; padding: 16px 14px 48px; }
-    h1 { font-size: 20px; margin: 4px 0 6px; letter-spacing: -0.01em; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 16px 14px 56px; }
+    h1 { font-size: 21px; margin: 4px 0 6px; letter-spacing: -0.01em; }
+    h2 { font-size: 16px; margin: 0 0 8px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
     .sub { color: var(--mut); font-size: 13px; margin: 0 0 14px; }
-    .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; margin-bottom: 14px; }
-    .badge { display: inline-block; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: rgba(63,185,80,.15); color: var(--ok); border: 1px solid rgba(63,185,80,.35); margin-right: 6px; margin-bottom: 4px; }
-    .badge.warn { background: rgba(210,153,34,.14); color: var(--warn); border-color: rgba(210,153,34,.35); }
-    video { width: 100%; border-radius: 10px; background: #000; display: block; margin-top: 8px; }
-    .jumps { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-    button { appearance: none; border: 1px solid var(--line); background: #21262d; color: var(--fg); padding: 8px 11px; border-radius: 9px; font-size: 13px; font-weight: 500; cursor: pointer; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; margin-bottom: 16px; }
+    .badge { display: inline-block; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: rgba(63,185,80,.15); color: var(--ok); border: 1px solid rgba(63,185,80,.35); margin-right: 4px; margin-bottom: 4px; }
+    .badge.blue { background: rgba(47,129,247,.15); color: #79c0ff; border-color: rgba(47,129,247,.35); }
+    video { width: 100%; border-radius: 10px; background: #000; display: block; margin-top: 6px; }
+    .jumps { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
+    button { appearance: none; border: 1px solid var(--line); background: #21262d; color: var(--fg); padding: 7px 10px; border-radius: 9px; font-size: 12.5px; font-weight: 500; cursor: pointer; touch-action: manipulation; }
     button:active { background: var(--acc); border-color: var(--acc); }
-    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 8px; font-size: 13px; }
-    .stat { background: #0d1117; border: 1px solid var(--line); border-radius: 10px; padding: 9px 10px; }
-    .stat b { display: block; font-size: 15px; color: var(--fg); margin-top: 2px; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 10px; font-size: 13px; }
+    .stat { background: #0d1117; border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; }
+    .stat b { display: block; font-size: 14px; color: var(--fg); margin-top: 2px; }
     .stat span { color: var(--mut); font-size: 11px; }
-    .note { font-size: 13px; color: #c9d1d9; margin: 8px 0 0; padding-left: 16px; }
+    .note { font-size: 12.5px; color: #c9d1d9; margin: 10px 0 0; padding-left: 16px; }
     .note li { margin: 4px 0; }
-    a.btn { display: inline-block; margin-top: 10px; background: var(--acc); color: #fff; text-decoration: none; padding: 9px 14px; border-radius: 9px; font-size: 13px; font-weight: 600; margin-right: 8px; }
+    .btns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    a.btn { display: inline-block; background: var(--acc); color: #fff; text-decoration: none; padding: 9px 13px; border-radius: 9px; font-size: 13px; font-weight: 600; }
     a.btn.sec { background: #21262d; border: 1px solid var(--line); color: var(--fg); }
-    .links { font-size: 12px; color: var(--mut); margin-top: 18px; display: flex; gap: 12px; flex-wrap: wrap; }
-    .links a { color: var(--mut); }
+    .proofs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 10px; }
+    .proofs a { display: block; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+    .proofs img { width: 100%; display: block; }
+    .links { font-size: 12px; color: var(--mut); margin-top: 18px; display: flex; gap: 14px; flex-wrap: wrap; }
+    .links a { color: #79c0ff; }
+    @media (max-width: 520px) { .grid, .proofs { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <h1>真人 10767 — 沉默的羔羊 EP1（v3.6）</h1>
+    <h1>VidClean v4.0 — 雙片全清手機驗收</h1>
     <p class="sub">
-      <span class="badge">v3.6 對標 Video 12 時序 ProPainter</span>
-      <span class="badge">細筆畫遮罩（保留真實眼神/嘴型）</span>
-      <span class="badge">黃果 OCR 0 / 273</span>
-      <span class="badge warn">動漫 18149 待確認後再跑</span>
+      <span class="badge">Blind Critic pro: 雙片 PASS (0 Blockers)</span>
+      <span class="badge blue">全無損 FFV1 中繼 → 單次 CRF 16 封裝</span>
+      <span class="badge">G0–G6 硬閘門</span>
+      <span class="badge blue">含荔枝短剧 &amp; 黄泡泡短剧全清</span>
     </p>
 
     <div class="card">
-      <div style="font-weight:600;font-size:15px;">1. 手機全片預覽（1280×720 / 30fps / 2m16s / 24 MB）</div>
-      <video id="mainVid" controls playsinline preload="metadata" src="10767_mobile_720p_v36.mp4"></video>
+      <h2>1. 真人 10767 — 沉默的羔羊 EP1 <span class="badge">PASS</span></h2>
+      <div class="sub" style="margin-bottom:6px">1280×720 / 30fps / 4,082f / <code>bt709 tv</code>｜黃果角標＋浮標＋插播飛球＋燒死「荔枝短剧 lizdj001.com」全清</div>
+      <video id="v10767" controls playsinline preload="metadata" src="10767_mobile_v4.mp4"></video>
       <div class="jumps">
-        <button onclick="seek(2.0)">0:02 bumper</button>
-        <button onclick="seek(5.0)">0:05 臉頰</button>
-        <button onclick="seek(40.0)">0:40 轉場</button>
-        <button onclick="seek(68.0)">1:08 說話特寫</button>
-        <button onclick="seek(88.0)">1:28 說話特寫</button>
-        <button onclick="seek(133.0)">2:13 結尾</button>
+        <button onclick="seek('v10767', 1.5)">0:01.5 飛球進場</button>
+        <button onclick="seek('v10767', 5.0)">0:05 臉頰</button>
+        <button onclick="seek('v10767', 40.0)">0:40 轉場補丁</button>
+        <button onclick="seek('v10767', 61.5)">1:01.5 第二插播</button>
+        <button onclick="seek('v10767', 68.8)">1:08.8 嘴型特寫</button>
+        <button onclick="seek('v10767', 99.0)">1:39 荔枝短剧</button>
+        <button onclick="seek('v10767', 120.9)">2:00.9 第三飛球</button>
+        <button onclick="seek('v10767', 131.5)">2:11.5 手機聊天</button>
       </div>
-      <a class="btn" href="https://github.com/altoslab-offical/vidclean-transfers/releases/download/v20261221-dual-v35/10767_._EP1_clean.mp4">下載高畫質主檔（44 MB）</a>
-      <a class="btn sec" href="https://github.com/altoslab-offical/vidclean-transfers/releases/download/v20261221-dual-v35/10767_mobile_720p_v36.mp4">下載手機版 MP4（24 MB）</a>
+      <div class="grid">
+        <div class="stat"><span>G0 結構 / PSNR</span><b>4082/4082 · lag=0 · 49.64 dB</b></div>
+        <div class="stat"><span>G1 飛球/插播 · G3 OCR</span><b>0 飛球 · 0 / 1,361 hits</b></div>
+        <div class="stat"><span>G2 荔枝短剧 (正/鏡)</span><b>0.106 / 0.151（PASS）</b></div>
+        <div class="stat"><span>G2 黃果浮標 · G4 細節</span><b>0.083 / 0.088 · 0 flags</b></div>
+      </div>
+      <div class="btns">
+        <a class="btn" href="https://github.com/altoslab-offical/vidclean-transfers/releases/download/v20261222-v4/10767_chenmo_de_gaoyang_ep1_clean_v4.mp4">下載母帶 CRF 16（32 MB）</a>
+        <a class="btn sec" href="https://github.com/altoslab-offical/vidclean-transfers/releases/download/v20261222-v4/10767_mobile_v4.mp4">下載手機版（26 MB）</a>
+      </div>
+      <div class="proofs">
+        <a href="v4_10767_proof.jpg" target="_blank"><img src="v4_10767_proof.jpg" alt="10767 G6 proof" loading="lazy" /></a>
+        <a href="v4_10767_orbs.jpg" target="_blank"><img src="v4_10767_orbs.jpg" alt="10767 step=1 orbs" loading="lazy" /></a>
+      </div>
     </div>
 
     <div class="card">
-      <div style="font-weight:600;font-size:15px;">2. v3.6 修復重點與實測指標</div>
+      <h2>2. 動漫 18149 — 女友的朋友 EP1 <span class="badge">PASS</span></h2>
+      <div class="sub" style="margin-bottom:6px">1280×720 / 24fps / 4,123f / <code>smpte170m tv</code>｜雙側橫幅跑馬燈＋玻璃膠囊＋4 鏡珍奶杯鏡像「黄泡泡短剧」全清＋字幕完整保留</div>
+      <video id="v18149" controls playsinline preload="metadata" src="18149_mobile_v4.mp4"></video>
+      <div class="jumps">
+        <button onclick="seek('v18149', 15.0)">0:15 珍奶特寫</button>
+        <button onclick="seek('v18149', 25.5)">0:25.5 雙杯鏡頭</button>
+        <button onclick="seek('v18149', 31.5)">0:31.5 手持杯+字幕</button>
+        <button onclick="seek('v18149', 50.5)">0:50.5 髮頂+桌杯</button>
+        <button onclick="seek('v18149', 82.5)">1:22.5 膠囊壓字幕</button>
+        <button onclick="seek('v18149', 89.2)">1:29.2 樓梯暗角</button>
+        <button onclick="seek('v18149', 156.0)">2:36 暗角橫幅</button>
+        <button onclick="seek('v18149', 167.3)">2:47.3 收尾暗角</button>
+      </div>
       <div class="grid">
-        <div class="stat"><span>Huangguo OCR 殘留</span><b>0 / 273（icon: 0）</b></div>
-        <div class="stat"><span>浮動標追蹤鎖定率</span><b>99.9%（4,077/4,082）</b></div>
-        <div class="stat"><span>頂部黃果角標閃動比</span><b>0.679（極平滑）</b></div>
-        <div class="stat"><span>Logo 最大跳動比</span><b>1.937（&lt; 2.2，0 漏幀）</b></div>
-        <div class="stat"><span>f=1200..1224 轉場補丁</span><b>grad corr 0.954 → 0.040</b></div>
-        <div class="stat"><span>7 處人臉/細節重修</span><b>405 幀（細筆畫遮罩）</b></div>
+        <div class="stat"><span>G0 結構 / PSNR</span><b>4123/4123 · lag=0 · 49.07 dB</b></div>
+        <div class="stat"><span>G3 OCR / 圖標</span><b>0 / 1,375 hits（icon: 0）</b></div>
+        <div class="stat"><span>G2 玻璃膠囊 (L/R)</span><b>0.090 / 0.079（PASS）</b></div>
+        <div class="stat"><span>字幕還原 / 珍奶杯</span><b>300 + 174 幀 · 0 殘留</b></div>
       </div>
       <ul class="note">
-        <li><strong>已修 0:02 果凍晃動</strong>：恢復 Video 12 同款時序 ProPainter bumper（<code>pad_pre=12, pad_post=12</code>）並保留人臉 y-band 保護。</li>
-        <li><strong>已修 0:05 臉頰透明殘影</strong>：移除壓縮影片上必閃的物理反解（<code>inpaint</code>），鎖定 <code>invisible → propainter</code>。</li>
-        <li><strong>已修 0:40 鏡像漏清</strong>：<code>_compute_present_mask</code> 補上 <code>±30f</code> lead-in 擴張，並重修 <code>f=1200..1224</code>。</li>
-        <li><strong>已修 1:08 嘴巴/眼睛抹糊</strong>：<code>sprite_pp_masks</code> 改用細筆畫原生遮罩（無 <code>FILLED</code>/<code>convexHull</code> 磚塊），完整保留真實張眼、睫毛與說話嘴型。</li>
-        <li><strong>誠實說明（非黃果）</strong>：<code>f=2970</code>、<code>f=3255</code> 兩筆 OCR 命中皆為原片燒死的舊浮水印「荔枝短剧 lizdj001.com」；<code>f=3960</code> 手機聊天模糊為原片自帶效果。</li>
+        <li>已依盲審補完：S07 <code>pill_R</code> 髮頂圓弧重建、S02 雙杯（手上＋前景桌杯）去字保珍珠、S07 桌上杯去字與 <code>1px</code> 亮線清除（<code>max_spike 135.5 → 16.0</code>）。</li>
+        <li>暗角橫幅 <code>banL/banR</code> 格紋全清，黃色播放星星圖示刻意保留（視為原片杯貼圖）。</li>
       </ul>
+      <div class="btns">
+        <a class="btn" href="https://github.com/altoslab-offical/vidclean-transfers/releases/download/v20261222-v4/18149_nvyou_de_pengyou_ep1_clean_v4.mp4">下載母帶 CRF 16（48 MB）</a>
+        <a class="btn sec" href="https://github.com/altoslab-offical/vidclean-transfers/releases/download/v20261222-v4/18149_mobile_v4.mp4">下載手機版（40 MB）</a>
+        <a class="btn sec" href="18149.html">18149 專頁</a>
+      </div>
+      <div class="proofs">
+        <a href="v4_18149_proof.jpg" target="_blank"><img src="v4_18149_proof.jpg" alt="18149 G6 proof" loading="lazy" /></a>
+        <a href="v4_18149_s07_s02.jpg" target="_blank"><img src="v4_18149_s07_s02.jpg" alt="18149 S07 hair and S02 cups" loading="lazy" /></a>
+      </div>
     </div>
 
     <div class="links">
+      <a href="https://github.com/altoslab-offical/vidclean-transfers/releases/tag/v20261222-v4">GitHub Release (v20261222-v4)</a>
+      <a href="https://github.com/altoslab-offical/cinetoken">CineToken Repo</a>
       <a href="10586.html">歷史：10586 任意門</a>
-      <a href="18149.html">待確認後重修：18149 女友的朋友</a>
     </div>
   </div>
   <script>
-    const v = document.getElementById('mainVid');
-    function seek(t) { v.currentTime = t; v.play().catch(()=>{}); v.scrollIntoView({behavior:'smooth', block:'center'}); }
+    function seek(id, t) {
+      const v = document.getElementById(id);
+      v.currentTime = t;
+      v.play().catch(() => {});
+      v.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
   </script>
 </body>
 </html>
