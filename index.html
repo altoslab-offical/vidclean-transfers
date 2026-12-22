@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>VidClean v4.0 — 雙片全清手機驗收（10767 + 18149）</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%232f81f7%22/><text x=%2250%22 y=%2268%22 font-size=%2256%22 text-anchor=%22middle%22 fill=%22white%22>V</text></svg>" />
+  <title>VidClean V5｜影片修復對照</title>
   <style>
     :root { --bg:#0d1117; --card:#161b22; --line:#30363d; --fg:#f0f6fc; --mut:#8b949e; --acc:#2f81f7; --ok:#3fb950; --warn:#d29922; }
     * { box-sizing: border-box; }
@@ -35,95 +36,51 @@
     .links a { color: #79c0ff; }
     @media (max-width: 520px) { .grid, .proofs { grid-template-columns: 1fr; } }
   </style>
-</head>
-<body>
-  <div class="wrap">
-    <h1>VidClean v4.0 — 雙片全清手機驗收</h1>
-    <p class="sub">
-      <span class="badge">Blind Critic pro: 雙片 PASS (0 Blockers)</span>
-      <span class="badge blue">全無損 FFV1 中繼 → 單次 CRF 16 封裝</span>
-      <span class="badge">G0–G6 硬閘門</span>
-      <span class="badge blue">含荔枝短剧 &amp; 黄泡泡短剧全清</span>
-    </p>
 
-    <div class="card">
-      <h2>1. 真人 10767 — 沉默的羔羊 EP1 <span class="badge">PASS</span></h2>
-      <div class="sub" style="margin-bottom:6px">1280×720 / 30fps / 4,082f / <code>bt709 tv</code>｜黃果角標＋浮標＋插播飛球＋燒死「荔枝短剧 lizdj001.com」全清</div>
-      <video id="v10767" controls playsinline preload="metadata" src="10767_mobile_v4.mp4"></video>
-      <div class="jumps">
-        <button onclick="seek('v10767', 1.5)">0:01.5 飛球進場</button>
-        <button onclick="seek('v10767', 5.0)">0:05 臉頰</button>
-        <button onclick="seek('v10767', 40.0)">0:40 轉場補丁</button>
-        <button onclick="seek('v10767', 61.5)">1:01.5 第二插播</button>
-        <button onclick="seek('v10767', 68.8)">1:08.8 嘴型特寫</button>
-        <button onclick="seek('v10767', 99.0)">1:39 荔枝短剧</button>
-        <button onclick="seek('v10767', 120.9)">2:00.9 第三飛球</button>
-        <button onclick="seek('v10767', 131.5)">2:11.5 手機聊天</button>
-      </div>
-      <div class="grid">
-        <div class="stat"><span>G0 結構 / PSNR</span><b>4082/4082 · lag=0 · 49.64 dB</b></div>
-        <div class="stat"><span>G1 飛球/插播 · G3 OCR</span><b>0 飛球 · 0 / 1,361 hits</b></div>
-        <div class="stat"><span>G2 荔枝短剧 (正/鏡)</span><b>0.106 / 0.151（PASS）</b></div>
-        <div class="stat"><span>G2 黃果浮標 · G4 細節</span><b>0.083 / 0.088 · 0 flags</b></div>
-      </div>
-      <div class="btns">
-        <a class="btn" href="https://github.com/altoslab-offical/vidclean-transfers/releases/download/v20261222-v4/10767_chenmo_de_gaoyang_ep1_clean_v4.mp4">下載母帶 CRF 16（32 MB）</a>
-        <a class="btn sec" href="https://github.com/altoslab-offical/vidclean-transfers/releases/download/v20261222-v4/10767_mobile_v4.mp4">下載手機版（26 MB）</a>
-      </div>
-      <div class="proofs">
-        <a href="v4_10767_proof.jpg" target="_blank"><img src="v4_10767_proof.jpg" alt="10767 G6 proof" loading="lazy" /></a>
-        <a href="v4_10767_orbs.jpg" target="_blank"><img src="v4_10767_orbs.jpg" alt="10767 step=1 orbs" loading="lazy" /></a>
-      </div>
-    </div>
-
-    <div class="card">
-      <h2>2. 動漫 18149 — 女友的朋友 EP1 <span class="badge">PASS</span></h2>
-      <div class="sub" style="margin-bottom:6px">1280×720 / 24fps / 4,123f / <code>smpte170m tv</code>｜雙側橫幅跑馬燈＋玻璃膠囊＋4 鏡珍奶杯鏡像「黄泡泡短剧」全清＋字幕完整保留</div>
-      <video id="v18149" controls playsinline preload="metadata" src="18149_mobile_v4.mp4"></video>
-      <div class="jumps">
-        <button onclick="seek('v18149', 15.0)">0:15 珍奶特寫</button>
-        <button onclick="seek('v18149', 25.5)">0:25.5 雙杯鏡頭</button>
-        <button onclick="seek('v18149', 31.5)">0:31.5 手持杯+字幕</button>
-        <button onclick="seek('v18149', 50.5)">0:50.5 髮頂+桌杯</button>
-        <button onclick="seek('v18149', 82.5)">1:22.5 膠囊壓字幕</button>
-        <button onclick="seek('v18149', 89.2)">1:29.2 樓梯暗角</button>
-        <button onclick="seek('v18149', 156.0)">2:36 暗角橫幅</button>
-        <button onclick="seek('v18149', 167.3)">2:47.3 收尾暗角</button>
-      </div>
-      <div class="grid">
-        <div class="stat"><span>G0 結構 / PSNR</span><b>4123/4123 · lag=0 · 49.07 dB</b></div>
-        <div class="stat"><span>G3 OCR / 圖標</span><b>0 / 1,375 hits（icon: 0）</b></div>
-        <div class="stat"><span>G2 玻璃膠囊 (L/R)</span><b>0.090 / 0.079（PASS）</b></div>
-        <div class="stat"><span>字幕還原 / 珍奶杯</span><b>300 + 174 幀 · 0 殘留</b></div>
-      </div>
-      <ul class="note">
-        <li>已依盲審補完：S07 <code>pill_R</code> 髮頂圓弧重建、S02 雙杯（手上＋前景桌杯）去字保珍珠、S07 桌上杯去字與 <code>1px</code> 亮線清除（<code>max_spike 135.5 → 16.0</code>）。</li>
-        <li>暗角橫幅 <code>banL/banR</code> 格紋全清，黃色播放星星圖示刻意保留（視為原片杯貼圖）。</li>
-      </ul>
-      <div class="btns">
-        <a class="btn" href="https://github.com/altoslab-offical/vidclean-transfers/releases/download/v20261222-v4/18149_nvyou_de_pengyou_ep1_clean_v4.mp4">下載母帶 CRF 16（48 MB）</a>
-        <a class="btn sec" href="https://github.com/altoslab-offical/vidclean-transfers/releases/download/v20261222-v4/18149_mobile_v4.mp4">下載手機版（40 MB）</a>
-        <a class="btn sec" href="18149.html">18149 專頁</a>
-      </div>
-      <div class="proofs">
-        <a href="v4_18149_proof.jpg" target="_blank"><img src="v4_18149_proof.jpg" alt="18149 G6 proof" loading="lazy" /></a>
-        <a href="v4_18149_s07_s02.jpg" target="_blank"><img src="v4_18149_s07_s02.jpg" alt="18149 S07 hair and S02 cups" loading="lazy" /></a>
-      </div>
-    </div>
-
-    <div class="links">
-      <a href="https://github.com/altoslab-offical/vidclean-transfers/releases/tag/v20261222-v4">GitHub Release (v20261222-v4)</a>
-      <a href="https://github.com/altoslab-offical/cinetoken">CineToken Repo</a>
-      <a href="10586.html">歷史：10586 任意門</a>
-    </div>
-  </div>
-  <script>
-    function seek(id, t) {
-      const v = document.getElementById(id);
-      v.currentTime = t;
-      v.play().catch(() => {});
-      v.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }
-  </script>
-</body>
-</html>
+<style>
+:root{--acc:#acd7ff;--line:#33404b} .wrap{max-width:900px;margin:auto} h1{font-size:clamp(24px,5vw,36px);margin:.4em 0} h2{font-size:19px} .card{padding:clamp(12px,3vw,22px);margin:22px 0}
+button,.btn{font-size:14px;min-height:44px;padding:10px 13px;cursor:pointer;color:#ebf1f8}
+button[aria-pressed=true]{background:#cae6ff;color:#102439;border-color:#cae6ff} .tabs{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:12px 0}
+time{color:#bac9d9;font-variant-numeric:tabular-nums}.sub{color:#b9c6d2;line-height:1.65;font-size:14px}.links a,a{color:#acd7ff}.tabs a{margin-left:auto;padding:10px 0;font-size:14px}
+video{aspect-ratio:16/9;background:#050709} button:focus-visible,a:focus-visible{outline:3px solid #f9c75e;outline-offset:3px}
+</style></head><body><main class="wrap">
+<h1>影片修復對照</h1>
+<p class="sub">V5 正式交付版　·　Blind Critic 複審 PASS<br>這兩支影片以 V4 母帶為底，局部修復後重新輸出。播放中可切換版本，比較同一時間點。舊版為 V4 手機預覽，壓縮程度不同。</p>
+<section class="card" id="v10767" data-code="10767">
+<h2>沉默的羔羊 <span class="badge blue">10767</span></h2><p class="sub">EP1　·　720p　·　30 fps　·　2 分 16 秒</p>
+<video controls playsinline preload="metadata" aria-label="沉默的羔羊 對照影片" src="10767_v5.mp4"></video>
+<div class="tabs"><button data-version="v5" aria-pressed="true">V5 修復版</button><button data-version="mobile_v4" aria-pressed="false">V4 舊版</button><button data-slow aria-pressed="false">0.5× 慢放</button><a download href="10767_v5.mp4">下載 V5</a></div>
+<div class="sub" role="status">留意開場和手機上的球形殘影，以及櫃門上移動的白字。</div><div class="jumps"><button type="button" data-seek="0.45"><time>0:00</time>　開場</button><button type="button" data-seek="4.8"><time>0:04</time>　臉部</button><button type="button" data-seek="40.4"><time>0:40</time>　櫃門</button><button type="button" data-seek="67.7"><time>1:07</time>　嘴型</button><button type="button" data-seek="120.4"><time>2:00</time>　手機</button></div></section><section class="card" id="v18149" data-code="18149">
+<h2>女友的朋友 <span class="badge blue">18149</span></h2><p class="sub">EP1　·　720p　·　24 fps　·　2 分 52 秒</p>
+<video controls playsinline preload="metadata" aria-label="女友的朋友 對照影片" src="18149_v5.mp4"></video>
+<div class="tabs"><button data-version="v5" aria-pressed="true">V5 修復版</button><button data-version="mobile_v4" aria-pressed="false">V4 舊版</button><button data-slow aria-pressed="false">0.5× 慢放</button><a download href="18149_v5.mp4">下載 V5</a></div>
+<div class="sub" role="status">留意右上角格紋、手指間的杯身與英文字幕邊緣。原本被遮住的背景是推估重建。</div><div class="jumps"><button type="button" data-seek="0"><time>0:00</time>　左上角</button><button type="button" data-seek="29.9"><time>0:29</time>　手持杯</button><button type="button" data-seek="31.5"><time>0:31</time>　右上角與字幕</button><button type="button" data-seek="49"><time>0:49</time>　頭髮</button><button type="button" data-seek="82"><time>1:22</time>　移動橫幅</button><button type="button" data-seek="91.25"><time>1:31</time>　眼睛輪廓</button><button type="button" data-seek="125"><time>2:05</time>　畫面切換</button></div></section>
+<section class="card"><h2>V5 原生畫質對照圖</h2><p class="sub">100% 原生裁切對照（V4 / V5 舊版 / V5 正式版），點圖可看原檔。</p><div class="proofs"><a href="v5_10767_proof.jpg"><img src="v5_10767_proof.jpg" alt="10767 V5 原生對照" loading="lazy" /></a><a href="v5_18149_3spots.jpg"><img src="v5_18149_3spots.jpg" alt="18149 V5 格紋與紅髮修正" loading="lazy" /></a><a href="v5_18149_neon.jpg"><img src="v5_18149_neon.jpg" alt="18149 V5 霓虹筆畫保留" loading="lazy" /></a><a href="v5_18149_hair.jpg"><img src="v5_18149_hair.jpg" alt="18149 V5 髮頂與瀏海修復" loading="lazy" /></a></div></section>
+<nav class="links"><a href="index.html">兩片對照</a><a href="18149.html">動漫專頁</a><a href="https://github.com/altoslab-offical/cinetoken">CineToken</a><a href="10586.html">任意門</a></nav>
+</main><script>
+for(const section of document.querySelectorAll('section[data-code]')){
+ const video=section.querySelector('video'), status=section.querySelector('[role=status]'), original=status.textContent;
+ const slow=section.querySelector('[data-slow]');
+ let pending=null;
+ const play=()=>video.play().catch(()=>{status.textContent='請點影片上的播放鍵繼續。'});
+ video.addEventListener('play',()=>document.querySelectorAll('video').forEach(v=>{if(v!==video)v.pause()}));
+ video.addEventListener('error',()=>{status.textContent='影片載入失敗，請重新整理或下載 V5。'});
+ video.addEventListener('loadedmetadata',()=>{
+   if(!pending)return;
+   const {t,playing,rate}=pending;pending=null;video.currentTime=Math.min(t,video.duration);video.playbackRate=rate;status.textContent=original;if(playing)play();
+ });
+ section.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.version){
+   if(b.getAttribute('aria-pressed')==='true')return;
+   pending=pending||{t:video.currentTime,playing:!video.paused,rate:video.playbackRate};
+   section.querySelectorAll('[data-version]').forEach(el=>el.setAttribute('aria-pressed',String(el===b)));
+   video.src=section.dataset.code+'_'+b.dataset.version+'.mp4';video.load();
+  }else if(b.dataset.seek){
+   const t=Number(b.dataset.seek);if(pending){pending.t=t;pending.playing=true}else{video.currentTime=t;play()}
+  }else if(b===slow){
+   const rate=slow.getAttribute('aria-pressed')==='true'?1:0.5;video.playbackRate=rate;if(pending)pending.rate=rate;slow.setAttribute('aria-pressed',String(rate===.5));
+  }
+ });
+}
+</script></body></html>
